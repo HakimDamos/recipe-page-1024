@@ -1,0 +1,521 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap");
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+
+:root {
+  --bg-white: hsl(0, 0%, 100%);
+  --stone--100: hsl(30, 54%, 90%);
+  --stone--150: hsl(30, 18%, 87%);
+  --stone--600: hsl(30, 10%, 34%);
+  --stone--650: hsl(25, 6%, 43%);
+  --stone--900: hsl(24, 5%, 18%);
+  --brown--800: hsl(14, 45%, 36%);
+  --rose--800: hsl(332, 51%, 32%);
+  --rose--50: hsl(330, 100%, 98%);
+  --font-one: "Young Serif", serif;
+  --font-two: "Outfit", sans-serif;
+}
+
+body {
+  height: 100vh;
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  background-color: var(--stone--100);
+  padding-top: 65rem;
+}
+
+main {
+  width: 48rem;
+  border-radius: 20px;
+  padding: 2.5rem 3rem;
+  display: grid;
+  place-content: center;
+  grid-template-columns: 1fr;
+  background-color: var(--bg-white);
+}
+
+.img-container {
+  width: 40rem;
+  height: 18rem;
+  margin-bottom: 2rem;
+}
+
+.img-container img {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  border-radius: 20px;
+}
+
+.eggRecipe-header {
+  font-family: var(--font-one);
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.eggRecipe-content {
+  font-family: var(--font-two);
+  font-size: 1rem;
+  color: var(--stone--600);
+  line-height: 1.5rem;
+  margin-bottom: 2.8rem;
+}
+
+/* Preparation section */
+.eggRecipe-preparation {
+  width: 40rem;
+  height: 12rem;
+  padding: 1.5rem 2rem;
+  font-family: var(--font-two);
+  background-color: var(--rose--50);
+  border-radius: 20px;
+  margin-bottom: 1rem;
+}
+
+.eggRecipe-preparation p {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--rose--800);
+  margin-bottom: 1rem;
+}
+
+.eggRecipe-preparation__list {
+  width: 37rem;
+  padding-left: 1rem;
+}
+
+.eggRecipe-preparation__list li::marker {
+  color: #7b284f;
+  font-size: 1em;
+}
+
+.eggRecipe-preparation__item {
+  font-size: 1rem;
+  color: var(--stone--600);
+  padding-left: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.eggRecipe-preparation__item span {
+  color: var(--stone--650);
+  font-weight: 700;
+}
+
+/* Ingredient section */
+.eggRecipe-ingredient {
+  width: 40rem;
+  height: 14rem;
+  padding: 1rem 0.5rem;
+}
+
+.eggRecipe-ingredient__header {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--brown--800);
+  margin-bottom: 1rem;
+}
+
+.eggRecipe-ingredient__list {
+  width: 37rem;
+  padding-left: 1rem;
+  font-family: var(--font-two);
+  color: var(--stone--650);
+  font-size: 1.05rem;
+  font-weight: 400;
+}
+
+.eggRecipe-ingredient__list li::marker {
+  color: #7b284f;
+  font-size: 1em;
+}
+
+.eggRecipe-ingredient__list li {
+  padding-left: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.border-line {
+  width: 40rem;
+  border-bottom: 1px solid #e0e0e0;
+  margin-bottom: 2rem;
+}
+
+/* Instrustions section */
+.eggRecipe-instrustions {
+  width: 40rem;
+  height: 25rem;
+  padding: 1rem 0.5rem;
+}
+
+.eggRecipe-instrustions__header {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--brown--800);
+  margin-bottom: 1rem;
+}
+
+.eggRecipe-instrustions__list {
+  width: 41rem;
+  padding-left: 1.5rem;
+  font-family: var(--font-two);
+  color: var(--stone--650);
+  font-size: 1.05rem;
+  font-weight: 400;
+}
+
+.eggRecipe-instrustions__list li::marker {
+  color: #7b284f;
+  font-size: 1em;
+  font-weight: bold;
+}
+
+.eggRecipe-instrustions__list li {
+  padding-left: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.eggRecipe-instrustions__list li span {
+  color: var(--stone--650);
+  font-weight: 700;
+}
+
+/* Nutrition section */
+.eggRecipe-nutrition {
+  width: 40rem;
+  height: 20rem;
+  padding: 1rem 0.5rem;
+}
+
+.eggRecipe-nutrition__header {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--brown--800);
+  margin-bottom: 1rem;
+}
+
+.eggRecipe-nutrition__description {
+  font-family: var(--font-two);
+  font-size: 1rem;
+  color: var(--stone--600);
+  line-height: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Table/List Styles */
+.eggRecipe-nutrition__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nutrition-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.nutrition-item:last-child {
+  border: none;
+}
+
+.nutrition-item .label {
+  font-weight: 400;
+  font-family: var(--font-two);
+  color: var(--stone--650);
+}
+
+.nutrition-item .value {
+  font-family: var(--font-two);
+  font-weight: 700;
+  color: var(--brown--800);
+  text-align: left;
+  width: 15rem;
+}
+
+footer {
+  width: 100%;
+  height: 5rem;
+  display: grid;
+  place-content: center;
+}
+
+footer .attribution {
+  font-family: var(--font-two);
+  font-size: 1rem;
+  text-align: center;
+}
+footer .attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+/* Media Queries for 375px */
+@media screen and (min-width: 375px) {
+  body {
+    padding-top: 72rem;
+  }
+  main {
+    width: 375px;
+    border-radius: 0px;
+    padding: 0rem 1.5rem;
+  }
+  .img-container {
+    width: 30rem;
+    height: 15rem;
+    margin-inline: auto;
+  }
+  .eggRecipe-header {
+    font-size: 2rem;
+    width: 21rem;
+    margin-inline: auto;
+    padding-left: 1rem;
+  }
+  .eggRecipe-content {
+    font-size: 1rem;
+    width: 20rem;
+    text-align: left;
+    margin-inline: auto;
+    word-spacing: 0.1rem;
+  }
+  .eggRecipe-preparation {
+    width: 20rem;
+    margin-inline: auto;
+  }
+  .eggRecipe-preparation__item {
+    font-size: 1rem;
+    word-wrap: break-all;
+    text-wrap: revert-layer;
+    width: 15rem;
+  }
+  .eggRecipe-ingredient {
+    width: 20rem;
+    height: 16rem;
+    margin-inline: auto;
+  }
+  .eggRecipe-ingredient__list {
+    width: 20rem;
+  }
+  .border-line {
+    width: 20rem;
+    margin-inline: auto;
+  }
+  .eggRecipe-instrustions {
+    width: 20rem;
+    height: 45rem;
+    margin-inline: auto;
+  }
+  .eggRecipe-instrustions__list {
+    width: 20rem;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-inline: auto;
+    padding-right: 1.05rem;
+  }
+  .eggRecipe-nutrition {
+    width: 20rem;
+    height: 25rem;
+    margin-inline: auto;
+  }
+  .eggRecipe-nutrition__description {
+    font-size: 0.9rem;
+    text-align: justify;
+    width: 18rem;
+  }
+  .nutrition-item {
+    justify-content: space-between;
+    padding: 20px 20px;
+  }
+  .nutrition-item .value {
+    width: 8rem;
+  }
+  footer .attribution {
+    font-size: 12px;
+    width: 12rem;
+  }
+}
+
+/* Media Queries for 500px */
+@media screen and (min-width: 500px) {
+  body {
+    padding-top: 75rem;
+  }
+  main {
+    padding: 1.5rem 1.5rem;
+    border-radius: 20px;
+  }
+  .img-container {
+    width: 20rem;
+    height: 13rem;
+  }
+}
+
+/* Media Queries for 1024px */
+@media screen and (min-width: 1024px) {
+  body {
+    padding-top: 80rem;
+  }
+  main {
+    padding-top: 3rem;
+    width: 800px;
+    border-radius: 20px;
+  }
+  .img-container {
+    width: 44rem;
+    height: 25rem;
+    margin-inline: auto;
+  }
+  .eggRecipe-header {
+    font-size: 3rem;
+    font-size: 3rem;
+    width: 45rem;
+    text-align: left;
+  }
+  .eggRecipe-content {
+    font-size: 1.2rem;
+    line-height: 1.6rem;
+    margin-bottom: 2.4rem;
+    width: 43rem;
+  }
+  .eggRecipe-preparation {
+    width: 45rem;
+    height: 15rem;
+  }
+  .eggRecipe-preparation p {
+    font-size: 1.7rem;
+    margin-bottom: 1.7rem;
+  }
+  .eggRecipe-preparation__item {
+    font-size: 1.2rem;
+    width: 20rem;
+  }
+  .eggRecipe-ingredient {
+    width: 40rem;
+    height: 16rem;
+  }
+  .eggRecipe-ingredient__header {
+    font-size: 2.2rem;
+  }
+  .eggRecipe-ingredient__list {
+    width: 40rem;
+    font-size: 1.2rem;
+  }
+  .border-line {
+    width: 40rem;
+  }
+  .eggRecipe-instrustions {
+    height: 35rem;
+    width: 40rem;
+  }
+  .eggRecipe-instrustions__header {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+  }
+  .eggRecipe-instrustions__list {
+    font-size: 1.2rem;
+    width: 38rem;
+    line-height: 1.5rem;
+  }
+  .eggRecipe-nutrition {
+    height: 28rem;
+    width: 40rem;
+  }
+  .eggRecipe-nutrition__header {
+    font-size: 2.2rem;
+  }
+  .eggRecipe-nutrition__description {
+    font-size: 1.02rem;
+    width: 38rem;
+  }
+  .eggRecipe-nutrition__list {
+    font-size: 1.2rem;
+  }
+  .nutrition-item {
+    padding: 25px 20px;
+  }
+  .nutrition-item .value {
+    width: 18rem;
+  }
+}
+
+/* Media Queries for 1440px */
+@media screen and (min-width: 1440px) {
+  body {
+    padding-top: 75rem;
+  }
+  main {
+    width: 850px;
+  }
+  .img-container {
+    width: 44rem;
+  }
+  .eggRecipe-header {
+    font-size: 2.75rem;
+    width: 44rem;
+    padding-left: 1.2rem;
+  }
+  .eggRecipe-content {
+    font-size: 1.1rem;
+    line-height: 1.7rem;
+    padding-left: 1.2rem;
+  }
+  .eggRecipe-preparation p {
+    font-size: 1.4rem;
+  }
+  .eggRecipe-preparation__item {
+    font-size: 1.1rem;
+  }
+  .eggRecipe-ingredient {
+    width: 40rem;
+    height: 15rem;
+  }
+  .eggRecipe-ingredient__header {
+    font-size: 2rem;
+  }
+  .eggRecipe-ingredient__list {
+    width: 40rem;
+    font-size: 1.1rem;
+  }
+  .eggRecipe-instrustions {
+    height: 35rem;
+  }
+  .eggRecipe-instrustions__header {
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+  }
+  .eggRecipe-instrustions__list {
+    font-size: 1.05rem;
+    line-height: 1.6rem;
+  }
+  .eggRecipe-nutrition {
+    height: 23rem;
+    width: 40rem;
+  }
+  .eggRecipe-nutrition__header {
+    font-size: 2rem;
+  }
+  .eggRecipe-nutrition__description {
+    font-size: 1.01rem;
+  }
+  .eggRecipe-nutrition__list {
+    font-size: 1rem;
+  }
+  .nutrition-item {
+    padding: 15px 40px;
+  }
+  .nutrition-item .label {
+    font-size: larger;
+  }
+  .nutrition-item .value {
+    font-size: larger;
+  }
+}
